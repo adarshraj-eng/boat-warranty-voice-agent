@@ -22,8 +22,8 @@ T = [
   "Use this only after you read back the product, problem, date and slot, and the caller said a clear yes. Do not call it for maybe, let me think, or silence. Call it once. Then read the replacement number back slowly.",
   {"order_id": S(OID), "issue": S("Same issue value you sent to check_warranty.", enum=ISSUES), "pickup_date": S("Date the caller chose, in YYYY-MM-DD format, for example 2026-12-24."), "slot": S("Slot the caller chose.", enum=["morning", "afternoon", "evening"])}, None),
  ("raise_ticket", "POST", "tickets", "I understand. Let me raise this with a specialist right away.",
-  "Use this before any transfer to a human, or when you cannot solve the problem: the caller is angry or asks for a person, the product arrived damaged, the wrong item came, they want a refund, the issue is not covered, or there is no pickup at their pincode.",
-  {"phone": S("Caller's 10-digit mobile number."), "reason": S("The reason for the ticket.", enum=REASONS), "summary": S("One or two sentences: what the caller said and what you already tried."), "order_id": S("Order ID if known, for example BOAT-482303. Leave empty if not known.")}, ["phone", "reason", "summary"]),
+  "Use this to have a human specialist call the customer back, whenever you cannot solve the problem: the caller is angry or asks for a person, the product arrived damaged, the wrong item came, they want a refund, the issue is not covered, or there is no pickup at their pincode.",
+  {"phone": S("Caller's 10-digit mobile number."), "reason": S("The reason for the ticket.", enum=REASONS), "summary": S("One or two sentences: what the caller said and what you already tried."), "order_id": S("Order ID if known, for example BOAT-482303. Send an empty string if not known.")}, None),
 ]
 out = pathlib.Path(__file__).parent.parent / "agent" / "tools"
 for n, m, p, pre, d, props, req in T:

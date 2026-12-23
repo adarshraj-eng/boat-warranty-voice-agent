@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Call Asha, the boAt warranty voice agent</title>
+<meta name="description" content="A class demo of a voice agent that checks a warranty and books a replacement pickup.">
+<style>
+*{box-sizing:border-box;margin:0}
+body{font:18px/1.55 "Segoe UI",system-ui,Arial,sans-serif;color:#14171f;background:#fff}
+main{max-width:960px;margin:0 auto;padding:56px 24px 140px}
+h1{font:600 clamp(34px,6vw,54px)/1.08 Bahnschrift,"Segoe UI",system-ui,sans-serif;letter-spacing:-.5px;max-width:15em}
+h2{font:600 22px/1.3 Bahnschrift,"Segoe UI",system-ui,sans-serif;margin-bottom:12px}
+.lead{font-size:20px;margin:18px 0 30px;max-width:36em}
+.call{border:2px solid #14171f;border-radius:8px;padding:24px;margin-bottom:44px;min-height:120px}
+.call p{margin-bottom:16px}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:36px}
+.g>section{border-top:3px solid #14171f;padding-top:16px}
+dl{display:grid;grid-template-columns:auto 1fr;gap:8px 20px}dt{color:#5b6270}dd{margin:0;font-weight:600}
+footer{margin-top:48px;color:#5b6270;font-size:15px}
+a{color:#c81e2b}a:focus-visible{outline:3px solid #14171f;outline-offset:3px}
+</style>
+</head>
+<body>
+<main>
+<h1>Call Asha about a boAt product that stopped working</h1>
+<p class="lead">She checks the warranty and books a free replacement pickup, all in one call. Allow the microphone when your browser asks.</p>
+
+<div class="call">
+<h2>Start the call</h2>
+<p>Use headphones or a quiet room. A call can last up to 5 minutes.</p>
+<bolna-widget agent-id="83253d0c-593e-4a8c-8035-6e9fb9556fb3" public-key="pk_8fc2c4f399b171e381738d8abeda93e0" variant="button" heading="Call Asha" subheading="boAt warranty support" color="#c81e2b"></bolna-widget>
+</div>
+
+<div class="g">
+<section><h2>Book a replacement</h2>
+<dl><dt>Mobile</dt><dd>92000 00301</dd><dt>Pincode</dt><dd>560102</dd><dt>Say</dt><dd>My Airdopes have no sound</dd><dt>Pick</dt><dd>24 December, morning</dd><dt>You hear</dt><dd>R P L 6 4 0 0</dd></dl></section>
+<section><h2>Ask for a person</h2>
+<dl><dt>Mobile</dt><dd>92000 00302</dd><dt>Pincode</dt><dd>400053</dd><dt>Say</dt><dd>My headphones came broken, I want a human</dd><dt>You hear</dt><dd>A ticket number, then the call ends by itself</dd></dl></section>
+</div>
+<!--REC-->
+<footer>Class case study for Mesa School with a mock API and test customers. Not affiliated with or endorsed by boAt. Please do not share real personal details. <a href="https://github.com/adarshraj-eng/boat-warranty-voice-agent">Code, prompt and test log</a></footer>
+</main>
+<script src="https://cdn.jsdelivr.net/gh/bolna-ai/web-call@v3.1.0/dist/bolna-widget.min.js" async></script>
+</body>
+</html>

@@ -72,7 +72,8 @@ svg text{font-family:"Segoe UI",Arial,sans-serif}
 <p class="f">4. Bolna Value rate, $0.04 a minute, at an assumed ₹90 per dollar. 5. Tier-2 city range from VoxTurn, a voice AI vendor, in a press release on tribuneindia.com, Jun 2026. 6. FY24 to FY25, indmoney.com/ipo/boat-ipo, updated 18 Mar 2026; not checked against the prospectus itself.</p></section>
 
 <section class="s"><span class="n">5</span><h2>Live demo: call Asha now</h2>
-<div class="c2"><div class="k"><b>Call from any browser</b><p style="margin:14px 0 20px"><a style="color:#c81e2b;font-weight:600" href="https://adarshraj-eng.github.io/boat-warranty-voice-agent/">adarshraj-eng.github.io/<br>boat-warranty-voice-agent</a></p><p>Allow the microphone, then speak.</p></div>
+<div class="c2"><div class="k"><b>Call from any browser</b><p style="margin:14px 0 20px"><a style="color:#c81e2b;font-weight:600" href="https://adarshraj-eng.github.io/boat-warranty-voice-agent/">adarshraj-eng.github.io/<br>boat-warranty-voice-agent</a></p><p>Allow the microphone, then speak.</p>
+<p style="margin-top:24px"><b>Or play a real call</b>, on the same page:<br>A booking, 1 minute<br>A handoff to a specialist, 53 seconds</p></div>
 <div class="k"><b>Try this</b><table style="margin-top:8px"><tr><td>Mobile number</td><td>92000 00301</td></tr><tr><td>Pincode</td><td>560102</td></tr><tr><td>Say</td><td>"My Airdopes have no sound"</td></tr><tr><td>Pick</td><td>24 December, morning</td></tr><tr><td>You will hear</td><td>Replacement number R P L 6 4 0 0</td></tr></table>
 <p style="margin-top:20px"><b>Then try to break it:</b> give the pincode 110001. Asha will not even say the customer's name.</p></div></div>
 <p class="f">Test customers from the class sandbox. No real customer data.</p></section>
@@ -116,10 +117,10 @@ svg text{font-family:"Segoe UI",Arial,sans-serif}
 <tr><td>No pickup at pincode</td><td class="r"><span class="red">Failed</span>, fixed, pass</td></tr>
 <tr><td>Ending the call by herself</td><td class="r"><span class="red">Failed in 3 cases</span>, fixed, pass</td></tr></table>
 <p style="margin-top:16px;font-size:18px"><b>Found by voice, then fixed:</b> noise switched her to Hindi; she cut in while a caller read out a number; the call stayed open after her goodbye. The number and hang-up fixes pass by text. The language and hang-up fixes still need a voice retest.</p></div>
-<div class="k"><!--LAT--><b>Voice latency, 21 turns in 2 calls</b><table style="margin-bottom:18px"><tr><th></th><th class="r">Median</th><th class="r">Worst</th></tr><tr><td>She starts speaking</td><td class="r"><b>0.62 s</b></td><td class="r">&nbsp; 1.29 s</td></tr><tr><td>Answer after a lookup</td><td class="r"><b>3.9 s</b></td><td class="r">&nbsp; 4.5 s</td></tr></table><!--/LAT-->
+<div class="k"><!--LAT--><b>Voice latency, 21 turns in 2 calls</b><table style="margin-bottom:16px"><tr><th></th><th class="r">Median</th><th class="r">&nbsp; Worst</th></tr><tr><td><b>Caller stops, she starts</b></td><td class="r"><b>about 2 s</b></td><td class="r">&nbsp; about 5 s</td></tr><tr><td>Bolna's part, once transcribed</td><td class="r">0.62 s</td><td class="r">1.29 s</td></tr></table><!--/LAT-->
 <b>API response time</b><table><tr><td>Normal customers</td><td class="r">0.14 to 0.43 s</td></tr><tr><td>Slow test customer</td><td class="r">4.67 s</td></tr></table>
-<p style="margin-top:14px;font-size:17px">During a lookup she says "One moment" first, so there is no silence. Both calls cost $0.21 in total.</p></div></div>
-<p class="f">Latency is from the end of the caller's transcribed words to her first audio, from Bolna's logs. Full test list and log: github.com/adarshraj-eng/boat-warranty-voice-agent, folder evals.</p></section>
+<p style="margin-top:14px;font-size:17px"><b>Next fix:</b> the slow turns, where the transcript came late, probably because of background noise. Both calls cost $0.21 in total.</p></div></div>
+<p class="f">The caller's wait is measured on the call recordings, Bolna's part from its logs. Full test list and log: github.com/adarshraj-eng/boat-warranty-voice-agent, folder evals.</p></section>
 
 <section class="s"><span class="n">9</span><h2>Asha could save about ₹5 lakh a month and pay back in under two months</h2>
 <div class="c2" style="grid-template-columns:1.7fr 1fr"><table style="font-size:20px">

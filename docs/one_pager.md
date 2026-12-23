@@ -10,8 +10,9 @@
 | Voice calls | 2 completed. 3 bugs found and fixed. Voice retest pending |
 | Direct API checks | 18 of 18 pass |
 | API response time | 0.14 to 0.43 seconds. Slow test customer: 4.67 seconds |
-| Voice latency per turn, 21 turns | Median 0.62 seconds, worst 1.29 seconds |
-| Full answer after an API lookup, 6 turns | Median 3.9 seconds, worst 4.5 seconds. She says "One moment" first |
+| Wait after the caller stops talking, 21 turns | About 2 seconds typically, about 5 at worst. Measured on the call recordings |
+| Bolna's part of that wait, once the caller's words are transcribed | Median 0.62 seconds, worst 1.29 seconds |
+| Full answer after an API lookup, once transcribed, 6 turns | Median 3.9 seconds, worst 4.5 seconds. She says a short line first |
 | Cost per minute | $0.04 (Bolna Value rate) |
 | Cost per call | $0.14 for 3 min 54 s and $0.07 for 1 min 38 s. About ₹11 for a 3-minute call at ₹90 per dollar |
 

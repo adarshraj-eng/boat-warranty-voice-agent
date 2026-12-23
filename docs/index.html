@@ -17,6 +17,7 @@ h2{font:600 22px/1.3 Bahnschrift,"Segoe UI",system-ui,sans-serif;margin-bottom:1
 .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:36px}
 .g>section{border-top:3px solid #14171f;padding-top:16px}
 dl{display:grid;grid-template-columns:auto 1fr;gap:8px 20px}dt{color:#5b6270}dd{margin:0;font-weight:600}
+.rec{margin-top:52px}figure{margin:0;border-top:3px solid #14171f;padding-top:16px}audio{width:100%;margin:12px 0}details p{margin-top:10px;font-size:16px}summary{cursor:pointer}summary:focus-visible{outline:3px solid #14171f;outline-offset:3px}.note{margin-top:24px;font-size:15px;color:#5b6270;max-width:46em}
 footer{margin-top:48px;color:#5b6270;font-size:15px}
 .call bolna-widget{position:static!important;inset:auto!important;display:inline-block}
 a{color:#c81e2b}a:focus-visible{outline:3px solid #14171f;outline-offset:3px}
@@ -39,7 +40,14 @@ a{color:#c81e2b}a:focus-visible{outline:3px solid #14171f;outline-offset:3px}
 <section><h2>Ask for a person</h2>
 <dl><dt>Mobile</dt><dd>92000 00302</dd><dt>Pincode</dt><dd>400053</dd><dt>Say</dt><dd>My headphones came broken, I want a human</dd><dt>You hear</dt><dd>A ticket number, then the call ends by itself</dd></dl></section>
 </div>
-<!--REC-->
+<section class="rec" aria-labelledby="rec"><h2 id="rec">Or listen to a real call</h2>
+<div class="g">
+<figure><figcaption><b>Booking a replacement</b>, 1 minute</figcaption><audio controls preload="metadata" src="audio/booking.mp3"></audio>
+<details><summary>Read what is said</summary><p><b>Asha:</b> Thank you, Aditi. I see your Airdopes 141 wireless earbuds and your Stone 352 Bluetooth speaker. Which product are you calling about, and what's wrong with it?</p><p><b>Caller:</b> I'm calling for my Airdopes. They have no sound.</p><p><b>Asha:</b> Let me check your warranty. Good news, Aditi. The no-sound issue with your Airdopes 141 is covered, and the replacement is free. Would you like me to arrange a pickup?</p><p><i>Cut: agreeing a day and time.</i></p><p><b>Asha:</b> That's your Airdopes 141, with no sound, for pickup on Thursday, 24 December, from 10 AM to 1 PM. Shall I book it?</p><p><b>Caller:</b> Sure, yes.</p><p><b>Asha:</b> Perfect. I am booking your replacement now. Your replacement number is R, P, L, 6, 4, 0, 0. The courier will pick up your Airdopes 141 on Thursday, 24 December, from 10 AM to 1 PM. Please keep the product ready.</p></details></figure>
+<figure><figcaption><b>Handing over to a specialist</b>, 53 seconds</figcaption><audio controls preload="metadata" src="audio/handoff.mp3"></audio>
+<details><summary>Read what is said</summary><p><b>Caller:</b> The delivery pin code is 4 0 0 0 5 3.</p><p><b>Asha:</b> Thank you. One moment while I find your orders. Thank you, Rajesh. I can see your Rockerz 450 wireless headphones order. What problem are you having with them?</p><p><b>Caller:</b> My headphones came broken and I want a human.</p><p><b>Asha:</b> I'm sorry your headphones arrived broken. I'll ask a specialist to call you back; is it right that your Rockerz 450 arrived broken and you'd like to speak with a person?</p><p><b>Caller:</b> Yes, that's right.</p><p><b>Asha:</b> I understand. Let me raise this with a specialist right away. Your ticket number is T, K, T, 2, 7, 5, 2. A specialist will call you within 4 hours. I am ending this call now. Goodbye.</p></details></figure>
+</div>
+<p class="note">Test calls from 23 December 2026, before our last fixes. These are parts of longer calls. The booking has one cut in the middle, which also removes a point where she switched to Hindi by mistake. The pauses are real. Background noise is muted while the caller is silent. In the handoff call, the line did not drop until the caller asked. We have since fixed both problems and tested the fixes by text.</p></section>
 <footer>Class case study for Mesa School with a mock API and test customers. Not affiliated with or endorsed by boAt. Please do not share real personal details. <a href="https://github.com/adarshraj-eng/boat-warranty-voice-agent">Code, prompt and test log</a></footer>
 </main>
 <script src="https://cdn.jsdelivr.net/gh/bolna-ai/web-call@v3.1.0/dist/bolna-widget.min.js" async></script>

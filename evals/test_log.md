@@ -49,14 +49,17 @@ Two web calls, both read from Bolna's execution logs.
 
 ### Latency
 
-Measured from the caller's transcribed words to Asha's first audio.
-
 | | Turns | Median | Worst |
 |---|---|---|---|
-| Asha starts speaking | 21 | 0.62 s | 1.29 s |
-| Full answer after an API lookup | 6 | 3.86 s | 4.47 s |
+| **What the caller waits:** they stop talking, Asha starts | 21 | about 2 s | about 5 s |
+| Bolna's part: words transcribed, Asha starts | 21 | 0.62 s | 1.29 s |
+| Words transcribed, full answer after an API lookup | 6 | 3.86 s | 4.47 s |
 
-The API itself takes about half a second. Most of the lookup time is the spoken "One moment" line, which plays before the lookup starts.
+The first row is measured on the two call recordings, where the caller and Asha are on separate channels. The other two come from Bolna's logs.
+
+**Correction:** we first reported only the 0.62 s figure. It starts when the caller's words are transcribed, not when they stop talking, so it left out most of the wait. The slowest turns are the ones where the transcript arrived 3 to 4 seconds after the caller stopped. Background noise is the likely reason. Not fixed yet. Next step: test a noise filter and a shorter end-of-speech wait.
+
+The API itself takes about half a second. In a lookup, she says a short line such as "One moment" before it starts.
 
 ### Bugs found by voice
 

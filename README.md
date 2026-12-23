@@ -36,7 +36,7 @@ If the product arrived damaged, the wrong item came, or the caller wants a refun
 | `agent/system_prompt.md` | The agent's prompt |
 | `agent/hangup_prompt.md` | The rule that decides when to end the call |
 | `agent/tools/` | JSON for the 6 tools. The API key is a placeholder |
-| `evals/eval_set.md` | 20 test cases |
+| `evals/eval_set.md` | 27 test cases |
 | `evals/test_log.md` | What happened in each test |
 | `evals/api_check.py` | Tests every API path without using voice credit |
 | `deck/` | Pitch deck, PDF and source |

@@ -6,7 +6,7 @@
 
 | Measure | Result |
 |---|---|
-| Test cases by text | All 20 pass. One failed first and was fixed |
+| Test cases by text | All 27 pass. Four failed first and were fixed |
 | Voice calls | 2 completed. 3 bugs found and fixed. Voice retest pending |
 | Direct API checks | 18 of 18 pass |
 | API response time | 0.14 to 0.43 seconds. Slow test customer: 4.67 seconds |

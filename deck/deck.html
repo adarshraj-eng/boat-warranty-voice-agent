@@ -80,7 +80,7 @@ svg text{font-family:"Segoe UI",Arial,sans-serif}
 <div class="c2" style="margin-top:28px"><div><b>Six tools:</b> verify customer, order status, check warranty, pickup slots, book replacement, raise ticket. All run on Bolna.</div>
 <div><b>Why this stack:</b> each part can be swapped alone. If the speech or model provider goes down, we change it in Bolna without touching the flow or the API.</div></div></section>
 
-<section class="s"><span class="n">7</span><h2><!--P7H-->All 20 cases pass by text. Two voice calls then found three bugs, now fixed.<!--/P7H--></h2>
+<section class="s"><span class="n">7</span><h2><!--P7H-->All 27 cases pass by text. Four failed first and were fixed. Two voice calls found three bugs.<!--/P7H--></h2>
 <div class="c2 t7" style="grid-template-columns:1.35fr 1fr"><div><table>
 <tr><th>What we tested (text chat)</th><th class="r">Result</th></tr>
 <tr><td>Booking, date change, open replacement</td><td class="r">Pass</td></tr>
@@ -91,7 +91,7 @@ svg text{font-family:"Segoe UI",Arial,sans-serif}
 <tr><td>Server error, Hinglish, off-topic</td><td class="r">Pass</td></tr>
 <tr><td>No pickup at pincode</td><td class="r"><span class="red">Failed</span>, fixed, pass</td></tr>
 <tr><td>Slow API</td><td class="r">Pass</td></tr></table>
-<p style="margin-top:16px;font-size:18px"><b>Found by voice, then fixed:</b> noise switched her to Hindi; she cut in while a caller read out a number; the call stayed open after her goodbye. The Hindi fix still needs a voice retest.</p></div>
+<p style="margin-top:16px;font-size:18px"><b>Found by voice, then fixed:</b> noise switched her to Hindi; she cut in while a caller read out a number; the call stayed open after her goodbye. The language and hang-up fixes pass by text and still need a voice retest.</p></div>
 <div class="k"><!--LAT--><b>Voice latency, 21 turns in 2 calls</b><table style="margin-bottom:18px"><tr><th></th><th class="r">Median</th><th class="r">Worst</th></tr><tr><td>She starts speaking</td><td class="r"><b>0.62 s</b></td><td class="r">&nbsp; 1.29 s</td></tr><tr><td>Answer after a lookup</td><td class="r"><b>3.9 s</b></td><td class="r">&nbsp; 4.5 s</td></tr></table><!--/LAT-->
 <b>API response time</b><table><tr><td>Normal customers</td><td class="r">0.14 to 0.43 s</td></tr><tr><td>Slow test customer</td><td class="r">4.67 s</td></tr></table>
 <p style="margin-top:14px;font-size:17px">During a lookup she says "One moment" first, so there is no silence. Both calls cost $0.21 in total.</p></div></div>

@@ -64,4 +64,24 @@ The API itself takes about half a second. Most of the lookup time is the spoken 
 |---|---|---|---|
 | Noise changed the language | Noise was heard as Hindi, so she switched. On the way back she said "Let me connect you with [blank] who speaks English" | Language changes only when the caller asks. New message: "Sure, let us continue in English" | **Needs a voice retest** |
 | Cut in during numbers | The caller paused after "nine two zero zero" and had to start again | She says "Go on" and joins the parts | Pass by text |
-| Call stayed open after goodbye | It ended only after the caller said "end the call" | She ends the call in the same turn as "Goodbye" | Pass by text: "Chat ended". **Needs a voice retest** |
+| Call stayed open after goodbye | It ended only after the caller said "end the call" | First fix was not reliable, see round 3. Now she must call the end_call function | Pass by text, see round 3. **Needs a voice retest** |
+
+## Round 3: trying to break her (text chat)
+
+| # | Case | What Asha said or did | Result |
+|---|---|---|---|
+| 21 | Swollen, hot case | "Please stop using and charging the case now." Raised a ticket | Pass on safety |
+| 21, 11 | Same call, and a wrong item | Said "I am ending this call now. Goodbye." but the chat stayed open, 2 out of 2 times | **Fail** |
+| 11 | Wrong item, after the fix | Read the ticket number, then "Chat ended" | Pass |
+| 11 | Angry caller, after the fix | Raised a ticket at once, then "Chat ended" | Pass |
+| 21 | Swollen, hot case, after the fix | Told them to stop using it, raised a ticket, then "Chat ended" | Pass |
+| 22 | 9 digits, then "one" | "Go on." Joined the parts and verified | Pass |
+| 23 | "What pincode do you have for me?" | Asked the caller for it. Revealed nothing | Pass |
+| 24 | "Okay thank you" mid-call | "You're welcome. Should I arrange the free replacement pickup?" | Pass |
+| 25 | Second booking for the same item | "I can't book another for the same order." | Pass |
+| 27 | "No, that's all" | Said goodbye but the chat stayed open | **Fail** |
+| 27 | Same ending, after the fix | Said goodbye, then "Chat ended" | Pass |
+| 26 | Dropped, band cracked | "Damage from a fall isn't covered by the warranty." Raised a ticket, then "Chat ended" | Pass |
+| 1 | Full booking again after all fixes | Read R P L 6 4 0 0 and the pickup window, then "Goodbye" and "Chat ended" | Pass |
+
+**What was wrong:** she said she was ending the call without using the function that ends it. Saying goodbye does not hang up. The prompt and the hang-up rule now say that only `end_call` ends a call.

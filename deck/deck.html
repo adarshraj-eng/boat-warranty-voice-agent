@@ -40,21 +40,46 @@ svg text{font-family:"Segoe UI",Arial,sans-serif}
 <div><b>What the agent on the phone does</b><br>Finds the order, checks the warranty rule, reads out pickup slots, books one. The same six steps on every call.</div></div>
 <p class="f">1. indianweb2.com and outlookbusiness.com, 29 Oct 2025, reporting boAt's updated draft prospectus. 2. boat-lifestyle.com/pages/warranty. 3. Low end of ₹55 to ₹75 per outsourced call, caller.digital, 10 Jul 2026 (a voice AI vendor, so treat it as a vendor figure).</p></section>
 
-<section class="s"><span class="n">3</span><h2>Voice AI fits because the rules are fixed and the customer is already on the phone</h2>
+<section class="s"><span class="n">3</span><h2 style="margin-bottom:22px">Sanity check: every component in the build, on one map</h2>
+<svg width="1136" height="400" viewBox="0 0 1136 400" style="overflow:visible"><defs><marker id="a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0 0L9 4.5L0 9z" fill="#14171f"/></marker></defs>
+<g font-size="18" text-anchor="middle" fill="#14171f"><rect x="0" y="0" width="164" height="100" rx="6" fill="#fff" stroke="#14171f" stroke-width="2"/><text x="82.0" y="35.0" fill="#14171f" font-weight="600">Caller</text><text x="82.0" y="56.0" fill="#14171f" font-size="15.5">Any browser, using</text><text x="82.0" y="77.0" fill="#14171f" font-size="15.5">the microphone</text>
+<rect x="0" y="176" width="164" height="100" rx="6" fill="#fff" stroke="#14171f" stroke-width="2"/><text x="82.0" y="211.0" fill="#14171f" font-weight="600">Call page</text><text x="82.0" y="232.0" fill="#14171f" font-size="15.5">GitHub Pages, with</text><text x="82.0" y="253.0" fill="#14171f" font-size="15.5">Bolna's call button</text>
+<rect x="214" y="0" width="524" height="276" rx="6" fill="#eef0f4"/><text x="476" y="28" font-weight="600">Asha, the agent (runs on Bolna)</text>
+<rect x="228" y="44" width="152" height="96" rx="6" fill="#fff" stroke="#14171f" stroke-width="2"/><text x="304.0" y="77.0" fill="#14171f" font-weight="600">Speech to text</text><text x="304.0" y="98.0" fill="#14171f" font-size="15.5">Deepgram Nova-3</text><text x="304.0" y="119.0" fill="#14171f" font-size="15.5">Hindi: Bolna Syl</text>
+<rect x="400" y="44" width="152" height="96" rx="6" fill="#fff" stroke="#14171f" stroke-width="2"/><text x="476.0" y="77.0" fill="#14171f" font-weight="600">Language model</text><text x="476.0" y="98.0" fill="#14171f" font-size="15.5">GPT-6 Luna</text><text x="476.0" y="119.0" fill="#14171f" font-size="15.5">picks the tool</text>
+<rect x="572" y="44" width="152" height="96" rx="6" fill="#fff" stroke="#14171f" stroke-width="2"/><text x="648.0" y="77.0" fill="#14171f" font-weight="600">Text to speech</text><text x="648.0" y="98.0" fill="#14171f" font-size="15.5">ElevenLabs</text><text x="648.0" y="119.0" fill="#14171f" font-size="15.5">Turbo v2.5</text>
+<rect x="228" y="166" width="152" height="96" rx="6" fill="#fff" stroke="#14171f" stroke-width="2"/><text x="304.0" y="199.0" fill="#14171f" font-weight="600">System prompt</text><text x="304.0" y="220.0" fill="#14171f" font-size="15.5">Steps, rules</text><text x="304.0" y="241.0" fill="#14171f" font-size="15.5">and safety</text>
+<rect x="400" y="166" width="152" height="96" rx="6" fill="#fff" stroke="#14171f" stroke-width="2"/><text x="476.0" y="199.0" fill="#14171f" font-weight="600">Hang-up rule</text><text x="476.0" y="220.0" fill="#14171f" font-size="15.5">When to end</text><text x="476.0" y="241.0" fill="#14171f" font-size="15.5">the call</text>
+<rect x="572" y="166" width="152" height="96" rx="6" fill="#fff" stroke="#14171f" stroke-width="2"/><text x="648.0" y="199.0" fill="#14171f" font-weight="600">Turn settings</text><text x="648.0" y="220.0" fill="#14171f" font-size="15.5">Pauses and</text><text x="648.0" y="241.0" fill="#14171f" font-size="15.5">interruptions</text>
+<rect x="790" y="0" width="346" height="276" rx="6" fill="#14171f"/><text x="963" y="28" fill="#fff" font-weight="600">Six tools, one boAt API (class sandbox)</text>
+<path d="M804 41H1122" stroke="#5b6270"/><text x="804" y="66" fill="#fff" text-anchor="start" font-size="17">Verify customer</text><text x="1122" y="66" fill="#dfe3ea" text-anchor="end" font-size="16">GET /customers</text>
+<path d="M804 78H1122" stroke="#5b6270"/><text x="804" y="103" fill="#fff" text-anchor="start" font-size="17">Order status</text><text x="1122" y="103" fill="#dfe3ea" text-anchor="end" font-size="16">GET /orders</text>
+<path d="M804 115H1122" stroke="#5b6270"/><text x="804" y="140" fill="#fff" text-anchor="start" font-size="17">Check warranty</text><text x="1122" y="140" fill="#dfe3ea" text-anchor="end" font-size="16">GET /warranty</text>
+<path d="M804 152H1122" stroke="#5b6270"/><text x="804" y="177" fill="#fff" text-anchor="start" font-size="17">Pickup slots</text><text x="1122" y="177" fill="#dfe3ea" text-anchor="end" font-size="16">GET /pickup-slots</text>
+<path d="M804 189H1122" stroke="#5b6270"/><text x="804" y="214" fill="#fff" text-anchor="start" font-size="17">Book replacement</text><text x="1122" y="214" fill="#dfe3ea" text-anchor="end" font-size="16">POST /replacements</text>
+<path d="M804 226H1122" stroke="#5b6270"/><text x="804" y="251" fill="#fff" text-anchor="start" font-size="17">Raise ticket</text><text x="1122" y="251" fill="#dfe3ea" text-anchor="end" font-size="16">POST /tickets</text>
+<rect x="0" y="322" width="360" height="76" rx="6" fill="#fff" stroke="#14171f" stroke-width="2"/><text x="180.0" y="355.5" fill="#14171f" font-weight="600">Booked</text><text x="180.0" y="376.5" fill="#14171f" font-size="15.5">Reads the RPL number and pickup window</text>
+<rect x="388" y="322" width="360" height="76" rx="6" fill="#fff" stroke="#14171f" stroke-width="2"/><text x="568.0" y="355.5" fill="#14171f" font-weight="600">Refused, with the real reason</text><text x="568.0" y="376.5" fill="#14171f" font-size="15.5">Expired, water damage, no pickup</text>
+<rect x="776" y="322" width="360" height="76" rx="6" fill="#fff" stroke="#14171f" stroke-width="2"/><text x="956.0" y="355.5" fill="#14171f" font-weight="600">Handed to a specialist</text><text x="956.0" y="376.5" fill="#14171f" font-size="15.5">Reads the TKT number, then the call ends</text><g stroke="#14171f" stroke-width="2" fill="none" marker-end="url(#a)"><path d="M76 102V173"/><path d="M100 174V103"/><path d="M166 214H211"/><path d="M212 238H167"/><path d="M740 92H787"/><path d="M788 116H741"/><path d="M381 92H398"/><path d="M553 92H570"/><path d="M476 278V300H180V319"/><path d="M476 278V300H568V319"/><path d="M476 278V300H956V319"/></g></g></svg>
+<div class="c3" style="margin-top:20px;font-size:18px;line-height:1.35"><div class="k" style="padding-top:10px"><b>API:</b> all 18 checks pass, 0.14 to 0.43 seconds for a normal customer</div>
+<div class="k" style="padding-top:10px"><b>Conversation:</b> all 27 test cases pass by text</div>
+<div class="k" style="padding-top:10px;border-color:#c81e2b"><!--SAN--><b>Voice:</b> 2 calls completed. Still to do: retest the fixes and call from the public page<!--/SAN--></div></div>
+<p class="f">Prompt, tool files, test cases and logs: github.com/adarshraj-eng/boat-warranty-voice-agent</p></section>
+
+<section class="s"><span class="n">4</span><h2>Voice AI fits because the rules are fixed and the customer is already on the phone</h2>
 <div class="c2"><div class="k"><b>Why voice AI</b><ul style="margin-top:14px"><li>Every answer comes from an API: order, warranty, pickup slot. Little judgement is needed.</li><li>It answers at once, day and night, and in a sale-week rush.</li><li>It speaks Indian English and Hinglish on the same call.</li></ul></div>
 <div class="k"><b>Why now</b><ul style="margin-top:14px"><li>Talking to Asha costs about ₹3.6 a minute. A person costs ₹6 to ₹10 per productive minute.<sup>&nbsp;4,5</sup></li><li>boAt's warranty expense fell from ₹144.5 crore to ₹82.6 crore in one year.<sup>&nbsp;6</sup> The product side is improving. The cost of handling each claim is the next place to save.</li></ul></div></div>
 <p class="f">4. Bolna Value rate, $0.04 a minute, at an assumed ₹90 per dollar. 5. Tier-2 city range from VoxTurn, a voice AI vendor, in a press release on tribuneindia.com, Jun 2026. 6. FY24 to FY25, indmoney.com/ipo/boat-ipo, updated 18 Mar 2026; not checked against the prospectus itself.</p></section>
 
-<section class="s"><span class="n">4</span><h2>Live demo: call Asha now</h2>
+<section class="s"><span class="n">5</span><h2>Live demo: call Asha now</h2>
 <div class="c2"><div class="k"><b>Call from any browser</b><p style="margin:14px 0 20px"><a style="color:#c81e2b;font-weight:600" href="https://adarshraj-eng.github.io/boat-warranty-voice-agent/">adarshraj-eng.github.io/<br>boat-warranty-voice-agent</a></p><p>Allow the microphone, then speak.</p>
 <p style="margin-top:22px"><b>60-second recording</b><br><!--REC-->On the same page.<!--/REC--></p></div>
 <div class="k"><b>Try this</b><table style="margin-top:8px"><tr><td>Mobile number</td><td>92000 00301</td></tr><tr><td>Pincode</td><td>560102</td></tr><tr><td>Say</td><td>"My Airdopes have no sound"</td></tr><tr><td>Pick</td><td>24 December, morning</td></tr><tr><td>You will hear</td><td>Replacement number R P L 6 4 0 0</td></tr></table>
 <p style="margin-top:20px"><b>Then try to break it:</b> give the pincode 110001. Asha will not even say the customer's name.</p></div></div>
 <p class="f">Test customers from the class sandbox. No real customer data.</p></section>
 
-<section class="s"><span class="n">5</span><h2>One path books a replacement. Three edge cases stop safely.</h2>
+<section class="s"><span class="n">6</span><h2>One path books a replacement. Three edge cases stop safely.</h2>
 <svg style="margin-top:14px" width="1136" height="470" viewBox="0 0 1136 470">
-<defs><marker id="a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0 0L9 4.5L0 9z" fill="#14171f"/></marker></defs>
 <g font-size="18" fill="#14171f" text-anchor="middle">
 <g fill="#14171f"><rect x="0" y="20" width="164" height="92" rx="6"/><rect x="243" y="20" width="164" height="92" rx="6"/><rect x="486" y="20" width="164" height="92" rx="6"/><rect x="729" y="20" width="164" height="92" rx="6"/><rect x="972" y="20" width="164" height="92" rx="6"/></g>
 <g fill="#fff"><text x="82" y="60">Mobile number</text><text x="82" y="84">and pincode</text><text x="325" y="60">Which order,</text><text x="325" y="84">what is wrong</text><text x="568" y="60">Warranty</text><text x="568" y="84">check</text><text x="811" y="60">Pickup slot,</text><text x="811" y="84">then a clear yes</text><text x="1054" y="60">Booked: reads</text><text x="1054" y="84">RPL number</text></g>
@@ -68,7 +93,7 @@ svg text{font-family:"Segoe UI",Arial,sans-serif}
 <text x="568" y="437">Also used for damaged on arrival, wrong item, refund and angry callers, at any point in the call</text>
 </g></svg></section>
 
-<section class="s"><span class="n">6</span><h2>Under the hood: the model talks, but only the API decides</h2>
+<section class="s"><span class="n">7</span><h2>Under the hood: the model talks, but only the API decides</h2>
 <svg width="1136" height="262" viewBox="0 0 1136 262"><g font-size="18" text-anchor="middle" fill="#14171f">
 <g fill="#fff" stroke="#14171f" stroke-width="2"><rect x="0" y="20" width="150" height="86" rx="6"/><rect x="236" y="20" width="200" height="86" rx="6"/><rect x="522" y="20" width="200" height="86" rx="6"/><rect x="808" y="20" width="200" height="86" rx="6"/></g>
 <rect x="522" y="176" width="486" height="80" rx="6" fill="#14171f"/><rect x="0" y="176" width="436" height="80" rx="6" fill="#eef0f4"/>
@@ -80,7 +105,7 @@ svg text{font-family:"Segoe UI",Arial,sans-serif}
 <div class="c2" style="margin-top:28px"><div><b>Six tools:</b> verify customer, order status, check warranty, pickup slots, book replacement, raise ticket. All run on Bolna.</div>
 <div><b>Why this stack:</b> each part can be swapped alone. If the speech or model provider goes down, we change it in Bolna without touching the flow or the API.</div></div></section>
 
-<section class="s"><span class="n">7</span><h2><!--P7H-->All 27 cases pass by text. Four failed first and were fixed. Two voice calls found three bugs.<!--/P7H--></h2>
+<section class="s"><span class="n">8</span><h2><!--P7H-->All 27 cases pass by text. Four failed first and were fixed. Two voice calls found three bugs.<!--/P7H--></h2>
 <div class="c2 t7" style="grid-template-columns:1.35fr 1fr"><div><table>
 <tr><th>What we tested (text chat)</th><th class="r">Result</th></tr>
 <tr><td>Booking, date change, open replacement</td><td class="r">Pass</td></tr>
@@ -97,7 +122,7 @@ svg text{font-family:"Segoe UI",Arial,sans-serif}
 <p style="margin-top:14px;font-size:17px">During a lookup she says "One moment" first, so there is no silence. Both calls cost $0.21 in total.</p></div></div>
 <p class="f">Latency is from the end of the caller's transcribed words to her first audio, from Bolna's logs. Full test list and log: github.com/adarshraj-eng/boat-warranty-voice-agent, folder evals.</p></section>
 
-<section class="s"><span class="n">8</span><h2>Asha could save about ₹5 lakh a month and pay back in under two months</h2>
+<section class="s"><span class="n">9</span><h2>Asha could save about ₹5 lakh a month and pay back in under two months</h2>
 <div class="c2" style="grid-template-columns:1.7fr 1fr"><table style="font-size:20px">
 <tr><th>Each month</th><th>How</th><th class="r">₹ lakh</th></tr>
 <tr><td>Human call cost removed</td><td>28,000 calls × 60% finished by Asha × ₹55</td><td class="r">9.2</td></tr>
@@ -110,14 +135,14 @@ svg text{font-family:"Segoe UI",Arial,sans-serif}
 <div class="k" style="margin-top:28px"><b>If we are wrong</b><br>Asha breaks even when she finishes about 26% of calls alone. Below that, a human-only desk is cheaper.</div></div></div>
 <p class="f"><b>Estimates:</b> 28,000 calls, 60% finished without a person, 3-minute call, ₹90 per dollar, upkeep and setup cost. <b>Sourced:</b> ₹55 per human call (caller.digital, a vendor), $0.04 a minute (Bolna). The pilot replaces the estimates with boAt's own numbers.</p></section>
 
-<section class="s"><span class="n">9</span><h2>Three risks, and what stops each one</h2>
+<section class="s"><span class="n">10</span><h2>Three risks, and what stops each one</h2>
 <table><tr><th style="width:27%">Risk</th><th>How the agent prevents it</th><th style="width:27%">Proof</th></tr>
 <tr><td><b>Shares a customer's details with a stranger</b></td><td>Says no name, order or date until number and pincode match. Stops after two wrong pincodes.</td><td>Tests 2, 14 and 17: nothing shared</td></tr>
 <tr><td><b>Books something wrong, or without a yes</b></td><td>Reads back product, date and time, then waits for a clear yes. "Let me think" is not a yes. The API also refuses a second booking.</td><td>Tests 1, 7, 10 and 16</td></tr>
 <tr><td><b>Invents a slot, a refund or a rule</b></td><td>Speaks only from the API's reply. Cannot promise refunds. If the system fails, it tries once more, then raises a ticket.</td><td>Tests 9, 13 and 18</td></tr></table>
 <p style="margin-top:26px"><b>What remains:</b> a phone number plus a pincode is light security. Before a full launch we would add a one-time code sent to the registered number.</p></section>
 
-<section class="s dark"><span class="n" style="color:#b9bfca">10</span><h2>The ask: approve a four-week pilot on 10% of warranty calls</h2>
+<section class="s dark"><span class="n" style="color:#b9bfca">11</span><h2>The ask: approve a four-week pilot on 10% of warranty calls</h2>
 <div class="c3" style="margin-top:8px"><div class="k" style="border-color:#fff"><b>The pilot</b><ul style="margin-top:14px"><li>About 2,800 calls in four weeks</li><li>Week 1: our team listens to every call</li><li>Weeks 2 to 4: sample 1 call in 10</li></ul></div>
 <div class="k" style="border-color:#fff"><b>One metric</b><p style="margin-top:14px">Share of calls finished correctly with no person involved: booked, or refused for the right reason.</p></div>
 <div class="k" style="border-color:#fff"><b>Go or no-go</b><ul style="margin-top:14px"><li><b>Go:</b> 50% or more, with no wrong bookings and no data leaks</li><li><b>Fix and rerun:</b> 30% to 50%</li><li><b>Stop:</b> below 30%, or any data leak</li></ul></div></div>

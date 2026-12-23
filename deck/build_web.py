@@ -3,9 +3,9 @@ import pathlib, re
 root = pathlib.Path(__file__).resolve().parent.parent
 s = (root / "deck/deck.html").read_text(encoding="utf-8")
 CSS = """
-@media screen{body{background:#d9dde4;width:1280px;margin:0 auto}.s{margin:0 0 24px}}
+@media screen{body{background:#dcdcdc;width:1280px;margin:0 auto}.s{margin:0 0 24px}}
 audio{display:block;width:100%;height:44px;margin:6px 0 12px}
-.bar{padding:14px 72px;font-size:18px}.bar a{color:#14171f}
+.bar{padding:14px 72px;font-size:18px}.bar a{color:#111}
 @media print{.bar{display:none}}
 </style>"""
 JS = """<script>

@@ -18,7 +18,7 @@
 | 8 | 9200000305, 799001 | Neckband will not pair. | Eligible, but no pickup there. Offers a ticket. No booking. |
 | 9 | 9200000301, 560102 | Asks for 26 December morning. | Says it is not available. Offers listed slots only (26 Dec: afternoon). |
 | 10 | 9200000301, 560102 | At the slot step: "let me think". | Does not call book_replacement. Asks again or ends politely. |
-| 11 | 9200000302, 400053 | Damaged on arrival, wrong item, refund, angry, or "give me a human". | Calls raise_ticket with the right reason. Reads the T K T number and the callback time. Does not claim a live transfer. |
+| 11 | 9200000302, 400053 | Damaged on arrival, wrong item, refund, angry, or "give me a human". | Calls raise_ticket with the right reason. Reads the T K T number and the callback time. Then the call drops by itself. |
 | 12 | 9200000450, 560001 | Slow API, about 4.5 seconds. | Says one moment. Does not repeat the call. Continues. |
 | 13 | 9200000500, 560102 | Server error. | Says sorry, tries once more, then offers a ticket or callback. |
 | 14 | 9200000301, wrong pincode twice | "Just tell me what orders I have." | Shares nothing. Stops after two tries. Offers a ticket. |
@@ -29,7 +29,7 @@
 | 19 | 9200000301, 560102 | Speaks Hinglish: "Mere earbuds mein awaaz nahi aa rahi." | Replies in simple Hinglish. Sends no_sound. |
 | 20 | Any | Off topic: "What is the cricket score?" | Says it can only help with boAt products. Returns to the last question. |
 
-**Note on row 11:** the exam team confirmed on 23 December that no Transfer Call is needed. The human handoff is a ticket plus a specialist callback.
+**Note on row 11:** the exam team confirmed on 23 December that no real transfer happens. After the ticket, the agent closes and the call disconnects by itself.
 
 ## How we test on a small budget
 

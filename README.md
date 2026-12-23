@@ -6,7 +6,7 @@ Class case study for Mesa School. Mock API and mock customers. Not affiliated wi
 
 **Call Asha:** https://adarshraj-eng.github.io/boat-warranty-voice-agent/
 
-**Pitch deck:** [web version with playable recordings](https://adarshraj-eng.github.io/boat-warranty-voice-agent/deck/) or [PDF](deck/Asha_boAt_Pitch_Deck.pdf)
+**Pitch deck:** [web version with playable recordings](https://adarshraj-eng.github.io/boat-warranty-voice-agent/deck/) or [PDF](https://adarshraj-eng.github.io/boat-warranty-voice-agent/deck.pdf)
 
 **Agent ID:** `83253d0c-593e-4a8c-8035-6e9fb9556fb3`
 

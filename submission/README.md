@@ -35,5 +35,5 @@ Setup of ₹8 lakh pays back in about 1.5 months. Asha breaks even if she finish
 - [Prompt](system_prompt.md) and [hang-up rule](hangup_prompt.md)
 - [Tool JSON](tools/), 6 tools. The API key is a placeholder
 - [Test log](test_log.md) and [27 test cases](eval_set.md)
-- [Pitch deck with playable recordings](https://adarshraj-eng.github.io/boat-warranty-voice-agent/deck/), or the [PDF](../deck/Asha_boAt_Pitch_Deck.pdf)
+- [Pitch deck with playable recordings](https://adarshraj-eng.github.io/boat-warranty-voice-agent/deck/), or the [PDF](https://adarshraj-eng.github.io/boat-warranty-voice-agent/deck.pdf)
 - [Call Asha, or play two recorded calls](https://adarshraj-eng.github.io/boat-warranty-voice-agent/)

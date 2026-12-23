@@ -15,7 +15,7 @@ const go=()=>{if(location.hash==="#demo")document.getElementById("demo").scrollI
 addEventListener("load",go);document.fonts.ready.then(go);
 document.querySelectorAll("audio").forEach((a,_,all)=>a.addEventListener("play",()=>all.forEach(b=>b!==a&&b.pause())));
 </script></body>"""
-PDF = "https://github.com/adarshraj-eng/boat-warranty-voice-agent/blob/main/deck/Asha_boAt_Pitch_Deck.pdf"
+PDF = "https://adarshraj-eng.github.io/boat-warranty-voice-agent/deck.pdf"
 def once(a, b):
     global s
     assert s.count(a) == 1, (s.count(a), a)

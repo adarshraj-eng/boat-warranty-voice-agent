@@ -4,6 +4,8 @@ Asha is an inbound voice agent built on Bolna. She verifies a caller, checks the
 
 Class case study for Mesa School. Mock API and mock customers. Not affiliated with or endorsed by boAt.
 
+**Call Asha:** https://adarshraj-eng.github.io/boat-warranty-voice-agent/
+
 **Agent ID:** `83253d0c-593e-4a8c-8035-6e9fb9556fb3`
 
 ## How it works
@@ -38,6 +40,7 @@ If the product arrived damaged, the wrong item came, or the caller wants a refun
 | `evals/test_log.md` | What happened in each test |
 | `evals/api_check.py` | Tests every API path without using voice credit |
 | `deck/` | Pitch deck, PDF and source |
+| `docs/index.html` | The public call page |
 | `docs/one_pager.md` | One-page summary with costs |
 
 ## Run the API checks
@@ -48,7 +51,7 @@ Set `SANDBOX_KEY` to the class key, then run `python evals/api_check.py`. It cre
 
 1. Create an agent in Bolna and paste in the prompt and the hang-up rule.
 2. Add each file in `agent/tools/` as a custom function. Replace `<CLASS_KEY>` in Bolna only, never in this repo.
-3. Set English as the default language and add Hindi.
+3. Set English as the default language and add Hindi. Let the language change only when the caller asks for it.
 
 ## Known limits
 

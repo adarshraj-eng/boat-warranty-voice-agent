@@ -11,6 +11,8 @@ audio{display:block;width:100%;height:44px;margin:6px 0 12px}
 JS = """<script>
 const fit=()=>{document.body.style.zoom=Math.min(1.5,document.documentElement.clientWidth/1280)};
 addEventListener("resize",fit);fit();
+const go=()=>{if(location.hash==="#demo")document.getElementById("demo").scrollIntoView()};
+addEventListener("load",go);document.fonts.ready.then(go);
 document.querySelectorAll("audio").forEach((a,_,all)=>a.addEventListener("play",()=>all.forEach(b=>b!==a&&b.pause())));
 </script></body>"""
 PDF = "https://github.com/adarshraj-eng/boat-warranty-voice-agent/blob/main/deck/Asha_boAt_Pitch_Deck.pdf"
@@ -22,6 +24,7 @@ once("</style>", CSS)
 once('<meta charset="utf-8">', '<meta charset="utf-8"><meta name="viewport" content="width=1280">')
 once("<body>", f'<body>\n<p class="bar"><a href="{PDF}">PDF version of this deck</a></p>')
 once("</body>", JS)
+s = re.sub(r'<!--BTN-->.*?<!--/BTN--><br>', '', s)
 s, n = re.subn(r'<a [^>]*href="[^"]*/audio/(\w+)\.mp3">([^<]+)</a>(?:<br>)?',
                r'<span style="display:block;font-size:20px">\2</span><audio controls preload="metadata" aria-label="\2" src="../audio/\1.mp3"></audio>', s)
 assert n == 2, n

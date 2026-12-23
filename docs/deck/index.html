@@ -88,7 +88,7 @@ audio{display:block;width:100%;height:44px;margin:6px 0 12px}
 <div class="k"><b class="tag">Why now</b><ul style="margin-top:14px"><li>Talking to Asha costs about ₹3.6 a minute. A person costs ₹6 to ₹10 per productive minute.<sup>&nbsp;4,5</sup></li><li>boAt's warranty expense fell from ₹144.5 crore to ₹82.6 crore in one year.<sup>&nbsp;6</sup> The product side is improving. The cost of handling each claim is the next place to save.</li></ul></div></div>
 <p class="f">4. Bolna Value rate, $0.04 a minute, at an assumed ₹90 per dollar. 5. Tier-2 city range from VoxTurn, a voice AI vendor, in a press release on tribuneindia.com, Jun 2026. 6. FY24 to FY25, indmoney.com/ipo/boat-ipo, updated 18 Mar 2026; not checked against the prospectus itself.</p></section>
 
-<section class="s"><span class="n">5</span><h2>Live demo: <b>call Asha <span class="u">now</span></b></h2>
+<section id="demo" class="s"><span class="n">5</span><h2>Live demo: <b>call Asha <span class="u">now</span></b></h2>
 <div class="c2"><div class="k"><b class="tag">Call from any browser</b><p style="margin:14px 0 20px"><a style="color:#2f5b96;font-weight:700" href="https://adarshraj-eng.github.io/boat-warranty-voice-agent/">adarshraj-eng.github.io/<br>boat-warranty-voice-agent</a></p><p>Allow the microphone, then speak.</p>
 <p style="margin-top:24px"><b>Or play a recorded call</b><span style="display:block;font-size:20px">Booking, 1 minute</span><audio controls preload="metadata" aria-label="Booking, 1 minute" src="../audio/booking.mp3"></audio><span style="display:block;font-size:20px">Handoff to a specialist, 53 seconds</span><audio controls preload="metadata" aria-label="Handoff to a specialist, 53 seconds" src="../audio/handoff.mp3"></audio></p>
 <p style="margin-top:14px;font-size:18px;color:#4e5358">Parts of two test calls, made before our last fixes. The room was noisy, which is probably why some replies are slow.</p></div>
@@ -168,5 +168,7 @@ audio{display:block;width:100%;height:44px;margin:6px 0 12px}
 <script>
 const fit=()=>{document.body.style.zoom=Math.min(1.5,document.documentElement.clientWidth/1280)};
 addEventListener("resize",fit);fit();
+const go=()=>{if(location.hash==="#demo")document.getElementById("demo").scrollIntoView()};
+addEventListener("load",go);document.fonts.ready.then(go);
 document.querySelectorAll("audio").forEach((a,_,all)=>a.addEventListener("play",()=>all.forEach(b=>b!==a&&b.pause())));
 </script></body></html>

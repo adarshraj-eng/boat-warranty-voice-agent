@@ -1,0 +1,19 @@
+PASS | row  1 | GET  customers     | HTTP 200 | 0.43s | Thank you, Aditi. I can see 2 orders: the Airdopes 141 wireless earbuds, which was delivered on Wednesday, 10 June 2026 and the Stone 352 Bluetooth sp
+PASS | row  1 | GET  warranty      | HTTP 200 | 0.14s | Good news. Your Airdopes 141 is under warranty till Wednesday, 9 June 2027 and this issue is covered. I can arrange a free replacement. We pick up the
+PASS | row  1 | GET  pickup-slots  | HTTP 200 | 0.14s | We can pick up on Thursday, 24 December in the morning or afternoon or evening, Saturday, 26 December in the afternoon and Monday, 28 December in the 
+PASS | row  1 | POST replacements  | HTTP 200 | 0.14s | Done. Your replacement number is R P L 6 4 0 0. Our courier will pick up the Airdopes 141 on Thursday, 24 December, from 10 AM to 1 PM. The new unit s
+PASS | row  2 | GET  customers     | HTTP 200 | 0.17s | The details do not match our record. Please say the delivery pincode again.
+PASS | row  3 | GET  customers     | HTTP 404 | 0.22s | I could not find any order with this phone number.
+PASS | row  4 | GET  warranty      | HTTP 200 | 0.28s | I am sorry, the warranty on your Stone 352 ended on Sunday, 1 November 2026, so it is not covered.
+PASS | row  5 | GET  warranty      | HTTP 200 | 0.26s | I am sorry, water damage is not covered by the warranty. I can raise a ticket so a specialist calls you about repair options.
+PASS | row  6 | GET  orders        | HTTP 200 | 0.19s | Your Wave Call 2 smartwatch, order B O A T 4 8 2 3 0 4, is on the way and should reach you by Saturday, 26 December. It cost 1,999 rupees.
+PASS | row  6 | GET  orders        | HTTP 200 | 0.25s | Your Stone 1200 Bluetooth speaker, order B O A T 4 8 2 3 0 7, was cancelled on Saturday, 5 December 2026. It cost 3,999 rupees.
+PASS | row  7 | GET  warranty      | HTTP 409 | 0.17s | There is already a replacement, R P L 1 7 3 1, for this order. The pickup is on Thursday, 24 December in the morning.
+PASS | row  8 | GET  warranty      | HTTP 200 | 0.16s | Good news. Your Rockerz 255 Pro Plus is under warranty till Monday, 4 October 2027 and this issue is covered. I can arrange a free replacement. We pic
+PASS | row  8 | GET  pickup-slots  | HTTP 200 | 0.25s | Sorry, we do not offer doorstep pickup at pincode 7 9 9 0 0 1 yet. You can courier the product to our service centre, or I can raise a ticket so a spe
+PASS | row  9 | POST replacements  | HTTP 409 | 0.25s | That pickup time is not available. We can pick up on Thursday, 24 December in the morning or afternoon or evening, Saturday, 26 December in the aftern
+PASS | row 11 | POST tickets       | HTTP 200 | 0.16s | I have raised ticket T K T 3 0 5 6. A specialist will call you within 4 hours.
+PASS | row 11 | POST tickets       | HTTP 200 | 0.14s | I have raised ticket T K T 5 1 1 0. A specialist will call you within 4 hours.
+PASS | row 12 | GET  customers     | HTTP 200 | 4.67s | Thank you, Demo. I can see your order for the Airdopes 141 wireless earbuds, which was delivered on Wednesday, 1 July 2026.
+PASS | row 13 | GET  customers     | HTTP 500 | 0.22s | The order system is not responding right now. Please try again in a minute.
+18/18 passed
